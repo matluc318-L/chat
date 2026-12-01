@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6366f1">
+  <title>Asistente virtual</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header>
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2C13.5 8 16 10.5 22 12C16 13.5 13.5 16 12 22C10.5 16 8 13.5 2 12C8 10.5 10.5 8 12 2Z"
+              fill="currentColor"/>
+          </svg>
+        </div>
+
+        <div>
+          <h1>Asistente virtual</h1>
+          <p>Microsoft Foundry</p>
+        </div>
+      </div>
+
+      <div class="head-actions">
+        <label class="speak-toggle" id="speakLabel"
+          title="Leer respuestas en voz alta">
+          <input type="checkbox" id="speak"
+            aria-label="Leer respuestas en voz alta">
+          <span class="switch"></span>
+          <span>Voz</span>
+        </label>
+
+        <button type="button" class="btn-ghost" id="reset">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5V19M5 12H19"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"/>
+          </svg>
+          Nueva conversación
+        </button>
+      </div>
+    </header>
+
+    <section id="log" aria-live="polite" aria-label="Conversación">
+
+      <div class="empty" id="empty">
+
+        <div class="welcome-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2C13.5 8 16 10.5 22 12C16 13.5 13.5 16 12 22C10.5 16 8 13.5 2 12C8 10.5 10.5 8 12 2Z"
+              fill="currentColor"/>
+          </svg>
+        </div>
+
+        <strong>¿En qué puedo ayudarte?</strong>
+
+        <p>Escribe tu consulta y empecemos a conversar.</p>
+
+        
+<div class="suggestions">
+
+  <button type="button" class="suggestion">
+    <span class="suggestion-icon gaming">
+      🎮
+    </span>
+    <span class="suggestion-text">Quiero armar una PC para gaming por S/ 3000, ¿qué componentes me recomiendas y puedes cotizar?</span>
+    <span class="suggestion-arrow">↗</span>
+  </button>
+
+  <button type="button" class="suggestion">
+    <span class="suggestion-icon payment">
+      💳
+    </span>
+    <span class="suggestion-text">¿Puedo pagar con Yape o Plin y a qué número debo enviar el pago?</span>
+    <span class="suggestion-arrow">↗</span>
+  </button>
+
+  <button type="button" class="suggestion">
+    <span class="suggestion-icon history">
+      🌎
+    </span>
+    <span class="suggestion-text">¿Quién descubrió América?</span>
+    <span class="suggestion-arrow">↗</span>
+  </button>
+
+</div>
+
+
+      </div>
+
+    </section>
+
+    <footer class="composer">
+
+      <form id="form" autocomplete="off">
+
+        <textarea
+          id="input"
+          rows="1"
+          placeholder="Escribe tu mensaje..."
+          aria-label="Mensaje"
+          maxlength="4000"></textarea>
+
+        <button type="submit" class="send" id="send"
+          aria-label="Enviar mensaje" title="Enviar mensaje">
+
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M5 12L12 5L19 12"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+          </svg>
+
+        </button>
+
+      </form>
+
+    </footer>
+
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
