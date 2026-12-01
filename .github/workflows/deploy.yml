@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 env:
-  AZURE_WEBAPP_NAME: dlustore-chatbot
+  AZURE_WEBAPP_NAME: dlustore-chatbot-1584692
 
 jobs:
   deploy:
